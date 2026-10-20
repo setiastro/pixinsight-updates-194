@@ -6,16 +6,16 @@
     </p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.5">
-      <package fileName="SetiAstroScripts10.06.2026.zip" sha1="b138d09284e1a719f7e16149fda8125ff227ed37" type="script" releaseDate="20261006">
+      <package fileName="SetiAstroScripts10.20.2026.zip" sha1="93e98a39c4c7f34c204d5bb5e55b307022dd68b3" type="script" releaseDate="20261020">
          <title>
-        AstroMark Signature Adder
+        ADBE
       </title>
          <remove>
         src/scripts/BlindSolver2000.xsgn
       </remove>
          <description>
             <p>
-Bug Fix in astromark signature adder that completely broke it for 1.9.5   this is now fixed and you should be able to use fully again.
+Update to ADBE to allow freehand exclusion zones.  Bug fixes on execution in global instance and fixed bug where not showing the gradient extracted actually was creating a hidden image, that has been fixed.
 		</p>
          </description>
       </package>
@@ -33,4 +33,4 @@ New repository link.  Be sure to update to https://updates.setiastro.com/   .Aut
       </package>
    </platform>
 </xri>
-<Signature developerId="FranklinMarek" timestamp="2026-10-06T14:15:13.488Z" encoding="Base64">ICPiAujhV3M+S1Tiwgi1QNBzyryKlhCPTouTcNPo+2Haw0PUpmbLhbzA3tszqnHzHkWrgSPebggPW27jSrPmDg==</Signature>
+<Signature developerId="FranklinMarek" timestamp="2026-10-20T13:51:17.874Z" encoding="Base64">93Ed6WDcQIx/C0TmhBStF1LtJ0iFAYVuAYHwfZUmiJflT5LYdsQi8eZK4VhvudzCk3HPmlXdF3kaJMiCSuoEAg==</Signature>
