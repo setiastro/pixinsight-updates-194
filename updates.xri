@@ -5,7 +5,7 @@
       This is the repository for PixInsight scripts by setiastro.com.
     </p>
    </description>
-   <platform os="all" arch="noarch" version="1.9.4:1.9.5">
+   <platform os="all" arch="noarch" version="1.9.4:1.9.9">
       <package fileName="SetiAstroScripts10.20.2026.zip" sha1="93e98a39c4c7f34c204d5bb5e55b307022dd68b3" type="script" releaseDate="20261020">
          <title>
         ADBE
@@ -33,4 +33,4 @@ New repository link.  Be sure to update to https://updates.setiastro.com/   .Aut
       </package>
    </platform>
 </xri>
-<Signature developerId="FranklinMarek" timestamp="2026-10-20T13:51:17.874Z" encoding="Base64">93Ed6WDcQIx/C0TmhBStF1LtJ0iFAYVuAYHwfZUmiJflT5LYdsQi8eZK4VhvudzCk3HPmlXdF3kaJMiCSuoEAg==</Signature>
+<Signature developerId="FranklinMarek" timestamp="2026-10-30T00:28:11.049Z" encoding="Base64">64/LK6WjKGuD49lJkU1dE1iZfjmjsOhJsguIKu2WLKky68Kq0isj3xfrMkxv+E3HoafH53QvqUZQtr7CVfN1CQ==</Signature>
