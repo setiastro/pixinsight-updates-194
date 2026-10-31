@@ -6,31 +6,64 @@
     </p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.9">
-      <package fileName="SetiAstroScripts10.20.2026.zip" sha1="93e98a39c4c7f34c204d5bb5e55b307022dd68b3" type="script" releaseDate="20261020">
+      <package fileName="SetiAstroScripts10.31.2026.zip" sha1="bdb18ddbfab6050b5451ea4b276ac85573a7f597" type="script" releaseDate="20261031">
          <title>
-        ADBE
+        Withdrawal of BlindSolver2000 and Cosmic Clarity
       </title>
          <remove>
         src/scripts/BlindSolver2000.xsgn
       </remove>
+         <remove>
+        src/scripts/CosmicClarity_SASpro.xsgn
+      </remove>
          <description>
             <p>
-Update to ADBE to allow freehand exclusion zones.  Bug fixes on execution in global instance and fixed bug where not showing the gradient extracted actually was creating a hidden image, that has been fixed.
+               <b>BlindSolver2000 and Cosmic Clarity (SASpro) are withdrawn from this repository.</b> This update removes the code signatures for both scripts. Neither is included in this package, and neither will be shipped in any future update. New installations will not receive them at all.
+		</p>
+            <p>
+Why: version 1.0.1 of the Certified PixInsight Developer rules, published 27 October 2026, added rule 5.8, which prohibits signed code from saving the current image, handing it to an external program or an online service, and bringing the result back into PixInsight. Both scripts are built on exactly that pattern. CosmicClarity_SASpro does it with the Cosmic Clarity command-line utility. BlindSolver2000 does it with ASTAP or astrometry.net, reading back the WCS they produce and handing it to PixInsight&apos;s own ImageSolver as a starting seed. The rule takes effect on 12 December 2026. Neither script can be made compliant without giving up the function it exists to perform, so rather than ship a hollowed-out version of either, I am withdrawing them.
+		</p>
+            <p>
+The .js files already on your system are left in place; nothing is deleted. With their signatures removed they will load only if you have enabled the execution of unsigned scripts. They are unmaintained as of today and will not be fixed against future PixInsight releases.
+		</p>
+            <p>
+Both tools continue to exist outside PixInsight. Cosmic Clarity remains available as a standalone application and command-line utility, and blind plate solving is built directly into Seti Astro Suite Pro. What ends here is the button inside PixInsight, not the capability.
+		</p>
+            <p>
+Thank you to everyone who has used these scripts over the past two years. They were written for free, for this community, and the number of people who made them part of their routine is the reason they were worth maintaining for as long as they were. I appreciate every one of you.
 		</p>
          </description>
       </package>
    </platform>
    <platform os="all" arch="noarch" version="1.8.8:1.9.3">
-      <package fileName="SetiAstroScripts07.25.2026_193.zip" sha1="2e658852b2e0f1ad7eaf0ca7da14853bfdbecb8a" type="script" releaseDate="20260725">
+      <package fileName="SetiAstroScripts10.31.2026_193.zip" sha1="a07ae4278f563ea23f641453a1cd91afb629939e" type="script" releaseDate="20261031">
          <title>
-        AutoDBE
+        Withdrawal of BlindSolver2000 and Cosmic Clarity
       </title>
+         <remove>
+        src/scripts/BlindSolver2000.xsgn
+      </remove>
+         <remove>
+        src/scripts/CosmicClarity_SASpro.xsgn
+      </remove>
          <description>
             <p>
-New repository link.  Be sure to update to https://updates.setiastro.com/   .AutoDBE for PI 1.9.3 had an issue.  Reuploading the correct AutoDBE for PI 1.9.3.
+               <b>BlindSolver2000 and Cosmic Clarity (SASpro) are withdrawn from this repository.</b> This update removes the code signatures for both scripts. Neither is included in this package, and neither will be shipped in any future update. New installations will not receive them at all.
+		</p>
+            <p>
+Why: version 1.0.1 of the Certified PixInsight Developer rules, published 27 October 2026, added rule 5.8, which prohibits signed code from saving the current image, handing it to an external program or an online service, and bringing the result back into PixInsight. Both scripts are built on exactly that pattern. CosmicClarity_SASpro does it with the Cosmic Clarity command-line utility. BlindSolver2000 does it with ASTAP or astrometry.net, reading back the WCS they produce and handing it to PixInsight&apos;s own ImageSolver as a starting seed. The rule takes effect on 12 December 2026. Neither script can be made compliant without giving up the function it exists to perform, so rather than ship a hollowed-out version of either, I am withdrawing them.
+		</p>
+            <p>
+The .js files already on your system are left in place; nothing is deleted. With their signatures removed they will load only if you have enabled the execution of unsigned scripts. They are unmaintained as of today and will not be fixed against future PixInsight releases.
+		</p>
+            <p>
+Both tools continue to exist outside PixInsight. Cosmic Clarity remains available as a standalone application and command-line utility, and blind plate solving is built directly into Seti Astro Suite Pro. What ends here is the button inside PixInsight, not the capability.
+		</p>
+            <p>
+Thank you to everyone who has used these scripts over the past two years. They were written for free, for this community, and the number of people who made them part of their routine is the reason they were worth maintaining for as long as they were. I appreciate every one of you.
 		</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="FranklinMarek" timestamp="2026-10-30T00:28:11.049Z" encoding="Base64">64/LK6WjKGuD49lJkU1dE1iZfjmjsOhJsguIKu2WLKky68Kq0isj3xfrMkxv+E3HoafH53QvqUZQtr7CVfN1CQ==</Signature>
+<Signature developerId="FranklinMarek" timestamp="2026-10-31T14:23:13.618Z" encoding="Base64">uFLHOMzdHGDyX132c5a/w7rk7eN6JPB6hmVS1nn0VTyQeiyncoO2gonRb6Nrkh7n2orWOUYU/FpRUHoBlt0lDQ==</Signature>
