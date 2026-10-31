@@ -6,9 +6,9 @@
     </p>
    </description>
    <platform os="all" arch="noarch" version="1.9.4:1.9.9">
-      <package fileName="SetiAstroScripts10.31.2026.zip" sha1="bdb18ddbfab6050b5451ea4b276ac85573a7f597" type="script" releaseDate="20261031">
+      <package fileName="SetiAstroScripts10.31.2026_1.zip" sha1="063a2471ea320ed62881ce0cf7804bbea65d1ef6" type="script" releaseDate="20261031">
          <title>
-        Withdrawal of BlindSolver2000 and Cosmic Clarity
+        Withdrawal of BlindSolver2000 and Cosmic Clarity, Update to WIMI
       </title>
          <remove>
         src/scripts/BlindSolver2000.xsgn
@@ -17,6 +17,9 @@
         src/scripts/CosmicClarity_SASpro.xsgn
       </remove>
          <description>
+            <p>
+               <b>Update to WIMI</b> Whats In My Image updated to the mirror simbad sites since the main simbad location is down.  Big Thank you to Jim for figuring that one out!
+		</p>
             <p>
                <b>BlindSolver2000 and Cosmic Clarity (SASpro) are withdrawn from this repository.</b> This update removes the code signatures for both scripts. Neither is included in this package, and neither will be shipped in any future update. New installations will not receive them at all.
 		</p>
@@ -66,4 +69,4 @@ Thank you to everyone who has used these scripts over the past two years. They w
       </package>
    </platform>
 </xri>
-<Signature developerId="FranklinMarek" timestamp="2026-10-31T14:23:13.618Z" encoding="Base64">uFLHOMzdHGDyX132c5a/w7rk7eN6JPB6hmVS1nn0VTyQeiyncoO2gonRb6Nrkh7n2orWOUYU/FpRUHoBlt0lDQ==</Signature>
+<Signature developerId="FranklinMarek" timestamp="2026-10-31T19:12:57.061Z" encoding="Base64">OH0SV0aee/27hBA07eIKC9gHYtx+dM5CAkVjOhqqFkyg3OwOm/R//oW0TmOFmmdv+D4uwqu2EwdvGk5aMroPDQ==</Signature>
